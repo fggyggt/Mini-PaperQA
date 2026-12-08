@@ -1,5 +1,9 @@
 # Mini-PaperQA
 
+![30 秒演示：Agent 发现位置编码的设计理由缺少证据，自动换词补搜，点击回答中的引用后定位到论文第 6 页。](docs/media/positional-encoding.gif)
+
+**30 秒看一次自动补搜。** 为演示证据不足时的行为，首轮只提供解释位置编码做法的片段。随后由 Agent 自行生成两次英文查询，在整篇论文中找到设计理由。画面回放本次运行的真实轨迹，已剪去模型等待时间。[观看或下载 MP4](docs/media/positional-encoding.mp4) · [论文第 6 页](https://arxiv.org/pdf/1706.03762#page=6)
+
 Mini-PaperQA 是一个受 FutureHouse 的 PaperQA2 启发的非官方学习项目，代码和测试在 Codex 协助下分阶段完成。打开一份 PDF、Markdown 或 TXT，用中文或英文提问，应用会检索片段、评估证据，并在发现证据缺口时换词补搜。点击回答里的页码引用，可以回到支撑结论的原文。
 
 文献搜索、针对问题给片段打分并提取上下文摘要（RCS）、使用证据生成带引用回答，这条工作流程参考了 PaperQA2。方法出处见 [FutureHouse 项目说明](https://github.com/Future-House/paper-qa#paperqa2-algorithm) 和 [Skarlinski 等人的 PaperQA2 论文（2024）](https://arxiv.org/abs/2409.13740)。
