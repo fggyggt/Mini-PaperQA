@@ -1,8 +1,10 @@
 # Mini-PaperQA
 
-一个用 Python 手写的文献问答桌面应用。打开一份 PDF、Markdown 或 TXT，用中文或英文提问。Agent 会从当前文档中检索片段、评估证据并检查问题的各个要点。遇到缺口时，它可以换关键词补搜。点击回答里的页码引用，可以回到支撑结论的原文。
+Mini-PaperQA 是一个受 FutureHouse 的 PaperQA2 启发的非官方学习项目，代码和测试在 Codex 协助下分阶段完成。打开一份 PDF、Markdown 或 TXT，用中文或英文提问，应用会检索片段、评估证据，并在发现证据缺口时换词补搜。点击回答里的页码引用，可以回到支撑结论的原文。
 
-项目参考了 [FutureHouse 的 PaperQA2](https://github.com/Future-House/paper-qa) 的论文搜索、证据提取与带引用作答流程。这里使用 Tkinter、pypdf 和官方 Google Gen AI SDK，核心循环直接用 Python 实现。
+文献搜索、针对问题给片段打分并提取上下文摘要（RCS）、使用证据生成带引用回答，这条工作流程参考了 PaperQA2。方法出处见 [FutureHouse 项目说明](https://github.com/Future-House/paper-qa#paperqa2-algorithm) 和 [Skarlinski 等人的 PaperQA2 论文（2024）](https://arxiv.org/abs/2409.13740)。
+
+本仓库把这些思路简化为一个使用 Tkinter 和 Gemini 的 Windows 桌面应用。可以点选引用核对 PDF 原句，按需翻译单个片段，也可以在「Agent 轨迹」里看到复合问题的哪些要点已获支持、哪些要点触发了补搜。
 
 ## 在 Windows 上运行
 
