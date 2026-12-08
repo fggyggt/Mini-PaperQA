@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.py[cod]
+.paperqa-cache/
+# 只发布随项目编写的两个示例。自己添加或下载的文献保留在本机。
+/papers/*
+!/papers/demo.pdf
+!/papers/notes.md
